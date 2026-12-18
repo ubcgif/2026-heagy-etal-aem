@@ -59,12 +59,10 @@ project:
   numbering:
     headings: true
   bibliography: refs.bib
+  downloads:
+    - title: pdf
+      url: heagy-et-al-2026-aem.pdf
+    - title: slides
+      url: Heagy-et-al-AEM.pdf
 site:
   template: article-theme
-  actions:
-    - title: pdf
-      url: ./heagy-et-al-2026-aem.pdf
-      static: true
-    - title: slides
-      url: ./Heagy-et-al-AEM.pdf
-      static: true
